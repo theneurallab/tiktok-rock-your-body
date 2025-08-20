@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.iphone {
+  width: 375px;
+  height: 652px;
+  background: #000;
+  border-radius: 40px;
+  padding: 0;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.status-bar {
+  display: none;
+}
+
+.dynamic-island {
+  display: none;
+}
+
+.content {
+  padding: 20px 10px 10px 10px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.lyrics-container {
+  text-align: left;
+}
+
+.lyrics-line {
+  font-size: 25px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  color: white;
+  opacity: 1;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  word-spacing: normal;
+  white-space: pre-wrap;
+}
+
+.lyrics-line.no-text {
+  height: 0;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.cursor {
+  display: inline-block;
+  width: 8px;
+  height: 25px;
+  background-color: white;
+  margin-left: 2px;
+  position: relative;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.lyrics-line.current {
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 25px;
+  letter-spacing: -0.02em;
+}
